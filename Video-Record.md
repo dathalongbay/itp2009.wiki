@@ -1,6 +1,6 @@
 Welcome to the itp2009 wiki!
-### ngày 3 :
-### ngày 4 : 
+### ngày 3 : https://youtu.be/xEAWvDnEYV0 và https://www.youtube.com/watch?v=zJjdZS8DaxM&feature=youtu.be
+### ngày 4 : https://youtu.be/3RIzU83Y32s
 ### ngày 5 : https://youtu.be/4nbtFwyse4g
 ### ngày 6 : https://youtu.be/dn6i-i2SeW4
 ### ngày 7 : https://youtu.be/YuEq3ZYZ9ak
