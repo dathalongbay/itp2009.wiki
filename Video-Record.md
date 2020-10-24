@@ -6,7 +6,7 @@ Welcome to the itp2009 wiki!
 ### ngày 7 : 
 ### ngày 8 :   
 ### ngày 9 : https://youtu.be/0T8PIRVXgtc
-### ngày 10 :
+### ngày 10 : https://youtu.be/kxVnbptXFsE
 ### ngày 11 :
 ### ngày 12 :
 ### ngày 13 :
