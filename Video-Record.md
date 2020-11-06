@@ -9,7 +9,7 @@ Welcome to the itp2009 wiki!
 ### ngày 10 : https://youtu.be/kxVnbptXFsE
 ### ngày 11 : https://youtu.be/e3TUyPR5LdE
 ### ngày 12 : https://youtu.be/N0IRMJAp9qY
-### ngày 13 :
+### ngày 13 : https://youtu.be/59YYV_WAz0Q
 ### ngày 14 :
 ### ngày 15 :
 ### ngày 16 :
