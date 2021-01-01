@@ -35,4 +35,9 @@ Welcome to the itp2009 wiki!
 ### ngày 31 :
 ### ngày 32 :
 ### ngày 33 :
+### ngày 34 :
+### ngày 35 :
+### ngày 36 :
+### ngày 37 :
+### ngày 38 :
 
