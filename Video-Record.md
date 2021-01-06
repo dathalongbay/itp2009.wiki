@@ -29,7 +29,7 @@ Welcome to the itp2009 wiki!
 ### ngày 25 : https://youtu.be/I7kjymQpGU4
 ### ngày 26 : https://youtu.be/XUyi8r06nn8
 ### ngày 27 : https://youtu.be/r50EvCXsTiM
-### ngày 28 :
+### ngày 28 : https://youtu.be/QgBJsrH2XyM
 ### ngày 29 :
 ### ngày 30 :
 ### ngày 31 :
